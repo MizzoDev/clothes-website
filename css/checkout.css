@@ -1,0 +1,100 @@
+/* ===========================================
+   CHECKOUT PAGE
+===========================================*/
+
+.checkout{
+    margin-top:120px;
+    padding:60px 8%;
+}
+
+.checkout h1{
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.checkout-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+/* FORM */
+
+.checkout-form{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.checkout-form h2{
+    margin:20px 0 10px;
+}
+
+.checkout-form input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.payment-methods{
+    margin:15px 0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.checkout-form button{
+    width:100%;
+    padding:15px;
+    background:#000;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    margin-top:20px;
+}
+
+/* SUMMARY */
+
+.checkout-summary{
+    background:#111;
+    color:#fff;
+    padding:30px;
+    border-radius:15px;
+}
+
+.checkout-summary h2{
+    margin-bottom:20px;
+}
+
+#orderSummary{
+    margin-bottom:20px;
+}
+
+.order-item{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+    color:#ccc;
+}
+
+#finalTotal{
+    border-top:1px solid #333;
+    padding-top:15px;
+    font-size:22px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.checkout-container{
+    grid-template-columns:1fr;
+}
+
+}

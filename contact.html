@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | VELORA</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/contact.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">VELORA</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<div class="nav-icons">
+<a href="cart.html">
+<i class="fas fa-shopping-bag"></i>
+</a>
+</div>
+
+</nav>
+</header>
+
+<section class="contact">
+
+<h1>Contact Us</h1>
+<p>We’re here to help. Send us a message.</p>
+
+<div class="contact-container">
+
+<!-- FORM -->
+<form class="contact-form" onsubmit="sendMessage(event)">
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<textarea id="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<!-- INFO -->
+<div class="contact-info">
+
+<h3>Get in touch</h3>
+
+<p><i class="fas fa-envelope"></i> support@velora.com</p>
+<p><i class="fas fa-phone"></i> +212 600 000 000</p>
+<p><i class="fas fa-location-dot"></i> Morocco</p>
+
+<div class="socials">
+<i class="fab fa-instagram"></i>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-x-twitter"></i>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/contact.js"></script>
+
+</body>
+</html>

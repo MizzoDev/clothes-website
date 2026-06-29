@@ -1,0 +1,113 @@
+/* ===========================================
+   VELORA SHOP PAGE
+===========================================*/
+
+/* SHOP HERO */
+.shop-hero{
+    margin-top:90px;
+    height:40vh;
+    background:url("https://images.unsplash.com/photo-1521334884684-d80222895322?w=1600")
+    center/cover;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.shop-hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.shop-hero h1{
+    position:relative;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.shop-hero p{
+    position:relative;
+    color:#ddd;
+    font-size:18px;
+}
+
+/* ===========================================
+   CONTROLS (SEARCH / FILTER / SORT)
+===========================================*/
+
+.shop-controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:60px 8% 30px;
+    flex-wrap:wrap;
+}
+
+.shop-controls input,
+.shop-controls select{
+    padding:15px 20px;
+    border-radius:50px;
+    border:1px solid #ddd;
+    outline:none;
+    font-size:15px;
+    min-width:220px;
+    background:white;
+    transition:.3s;
+}
+
+.shop-controls input:focus,
+.shop-controls select:focus{
+    border-color:#000;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* ===========================================
+   SHOP PRODUCTS GRID
+===========================================*/
+
+.shop-products{
+    padding:20px 8% 100px;
+}
+
+/* reuse product-grid from style.css */
+
+/* small improvement for shop page cards */
+.shop-products .product-card{
+    cursor:pointer;
+}
+
+/* ===========================================
+   HOVER EFFECT ENHANCEMENT
+===========================================*/
+
+.shop-products .product-card:hover{
+    transform:translateY(-10px) scale(1.01);
+}
+
+/* ===========================================
+   RESPONSIVE
+===========================================*/
+
+@media(max-width:900px){
+
+.shop-hero h1{
+    font-size:42px;
+}
+
+.shop-controls{
+    flex-direction:column;
+    align-items:center;
+}
+
+.shop-controls input,
+.shop-controls select{
+    width:100%;
+    max-width:400px;
+}
+
+}

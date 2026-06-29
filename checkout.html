@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Checkout | VELORA</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/checkout.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">VELORA</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="cart.html">Cart</a></li>
+</ul>
+
+<div class="nav-icons">
+<i class="fas fa-shopping-bag"></i>
+</div>
+
+</nav>
+</header>
+
+<section class="checkout">
+
+<h1>Checkout</h1>
+
+<div class="checkout-container">
+
+<!-- FORM -->
+<div class="checkout-form">
+
+<h2>Shipping Details</h2>
+
+<input type="text" placeholder="Full Name" id="name">
+<input type="email" placeholder="Email" id="email">
+<input type="text" placeholder="Address" id="address">
+<input type="text" placeholder="City" id="city">
+<input type="text" placeholder="Phone Number" id="phone">
+
+<h2>Payment Method</h2>
+
+<div class="payment-methods">
+
+<label>
+<input type="radio" name="payment" checked>
+Cash on Delivery
+</label>
+
+<label>
+<input type="radio" name="payment">
+Credit Card
+</label>
+
+</div>
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+
+</div>
+
+<!-- SUMMARY -->
+<div class="checkout-summary">
+
+<h2>Order Summary</h2>
+
+<div id="orderSummary"></div>
+
+<h3 id="finalTotal">$0.00</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

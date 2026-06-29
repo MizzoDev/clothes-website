@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Product | VELORA</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/product.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav class="navbar">
+
+<div class="logo">VELORA</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<div class="nav-icons">
+<i class="fas fa-search"></i>
+<i class="fas fa-heart"></i>
+
+<a href="cart.html">
+<i class="fas fa-shopping-bag"></i>
+</a>
+
+</div>
+
+</nav>
+</header>
+
+<!-- PRODUCT SECTION -->
+<section class="product-page">
+
+<div class="product-container">
+
+<!-- IMAGES -->
+<div class="product-images">
+
+<img id="mainImage"
+src=""
+alt="product">
+
+<div class="thumbs">
+<img onclick="changeImage(this)" src="" alt="">
+<img onclick="changeImage(this)" src="" alt="">
+<img onclick="changeImage(this)" src="" alt="">
+</div>
+
+</div>
+
+<!-- INFO -->
+<div class="product-details">
+
+<h1 id="productName"></h1>
+
+<p class="category" id="productCategory"></p>
+
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="far fa-star"></i>
+</div>
+
+<h2 class="price" id="productPrice"></h2>
+
+<p class="desc">
+Premium streetwear crafted with high quality materials and modern fit design.
+</p>
+
+<!-- SIZE -->
+<div class="sizes">
+
+<h4>Size</h4>
+
+<div class="size-options">
+<span onclick="selectSize(this)">S</span>
+<span onclick="selectSize(this)">M</span>
+<span onclick="selectSize(this)">L</span>
+<span onclick="selectSize(this)">XL</span>
+</div>
+
+</div>
+
+<!-- COLOR -->
+<div class="colors">
+
+<h4>Color</h4>
+
+<div class="color-options">
+
+<span class="black"></span>
+<span class="white"></span>
+<span class="gray"></span>
+
+</div>
+
+</div>
+
+<!-- QUANTITY -->
+<div class="quantity">
+
+<button onclick="changeQty(-1)">-</button>
+<span id="qty">1</span>
+<button onclick="changeQty(1)">+</button>
+
+</div>
+
+<!-- BUTTONS -->
+<button class="add-cart" onclick="addToCart()">
+Add To Cart
+</button>
+
+<button class="buy-now">
+Buy Now
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/product.js"></script>
+
+</body>
+</html>
